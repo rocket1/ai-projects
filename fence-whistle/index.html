@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fence Whistle · Frinchaboy Apps</title>
+  <meta name="description" content="A Wi-Fi gadget that answers barking with a short ultrasonic burst that dogs hear clearly and most adults can't.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23c8ff00'/><text x='50' y='78' font-family='Impact,sans-serif' font-size='80' text-anchor='middle' fill='%230a0a0a'>F</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="../project.css" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <a class="back" href="../">← All projects</a>
+    <h1>Fence Whistle</h1>
+    <p class="kind">Hardware design · ESP32</p>
+    <article>
+      <img src="../images/fence-whistle.jpg" alt="Wiring diagram for an ESP32 driving two piezo horn tweeters">
+      <div class="text">
+        <p>An ESP32 board hosts a small web page on your Wi-Fi. Press a button and it drives two piezo horn tweeters at 22–26 kHz.</p>
+        <ul>
+          <li>Sweep, pulse, and steady tone modes</li>
+          <li>A simple web API for Home Assistant or iOS Shortcuts</li>
+          <li>Bursts capped at 5 seconds, with a 10-second cooldown</li>
+          <li>Runs from a 12-volt supply or a battery</li>
+        </ul>
+      </div>
+      <figure><img src="../images/fence-whistle-wiring.jpg" alt="Wiring diagram" loading="lazy"><figcaption>Wiring diagram</figcaption></figure>
+    </article>
+  </main>
+</body>
+</html>

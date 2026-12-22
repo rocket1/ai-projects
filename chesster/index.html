@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chesster · Frinchaboy Apps</title>
+  <meta name="description" content="Film a chess game from above and get the moves back as text. It works out each move without ever identifying a piece.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23c8ff00'/><text x='50' y='78' font-family='Impact,sans-serif' font-size='80' text-anchor='middle' fill='%230a0a0a'>F</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="../project.css" rel="stylesheet">
+</head>
+<body>
+  <main>
+    <a class="back" href="../">← All projects</a>
+    <h1>Chesster</h1>
+    <p class="kind">Command-line tool · Python and OpenCV</p>
+    <article>
+      <img src="../images/chesster.jpg" alt="An overhead view of a chessboard with a detection grid drawn over it">
+      <div class="text">
+        <p>Point Chesster at an overhead video of a chess game and it prints the moves. It finds the board, follows a hand-held camera, waits for the hands to clear, and checks which squares changed.</p><p>Then it lets the rules do the work: of all the legal moves, the one that best explains the changes wins.</p><pre>$ chesster game.mov
+1. e4 e5
+2. Nf3 Nc6
+3. Bb5 a6</pre>
+        <ul>
+          <li>Exports standard PGN or UCI, with optional timestamps</li>
+          <li>Can render a clean, animated replay video of the game</li>
+          <li>Handles captures, castling, and en passant</li>
+          <li>Skips frames where a hand covers the board</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

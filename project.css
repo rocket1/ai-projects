@@ -1,0 +1,20 @@
+/* Shared by the project description pages. Palette and type match index.html. */
+:root { --ink: #0a0a0a; --paper: #f3f3ee; --lime: #c8ff00; --cyan: #00fdd9; --magenta: #c8007a; --muted: #4a4a44; --dim: #9a9a92;
+  --display: "Anton", Impact, "Arial Narrow", sans-serif; --sans: "Space Grotesk", system-ui, sans-serif; --mono: "Space Mono", ui-monospace, Menlo, monospace; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: #fff; font: 17px/1.6 var(--sans); }
+main { max-width: 860px; margin: 0 auto; padding: 32px 16px 56px; }
+a { color: inherit; text-decoration-color: var(--magenta); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; }
+.back { font: 700 .85rem/1 var(--mono); color: var(--cyan); }
+h1 { margin: 32px 0 12px; font: 400 clamp(2.8rem, 10vw, 5.5rem)/.95 var(--display); text-transform: uppercase; color: var(--lime); }
+.kind { margin: 0 0 28px; font: .9rem/1.5 var(--mono); color: var(--dim); }
+article { padding: 16px 16px 28px; background: var(--paper); color: var(--ink); box-shadow: 10px 10px 0 var(--magenta); margin-right: 10px; }
+img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); }
+.text { max-width: 64ch; padding: 8px 8px 0; }
+.text li { margin-bottom: 6px; }
+pre { overflow-x: auto; padding: 14px; background: var(--ink); color: var(--lime); font: .9rem/1.5 var(--mono); }
+figure { margin: 28px 0 0; }
+figcaption { padding: 6px 8px 0; font: .85rem/1.5 var(--mono); color: var(--muted); }
+.btn { display: inline-block; margin-top: 8px; padding: 10px 14px; background: var(--ink); color: var(--lime); font: 700 .85rem/1.2 var(--mono); text-decoration: none; }
+.pixel { image-rendering: pixelated; }
